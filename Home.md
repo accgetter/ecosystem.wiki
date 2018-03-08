@@ -1,6 +1,6 @@
 Welcome to the ecosystem wiki!
 
-technology of favorite hype around me.
+favorite of technology hype around me.
 
 
 
